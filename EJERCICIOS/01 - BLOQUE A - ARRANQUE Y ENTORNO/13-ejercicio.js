@@ -6,3 +6,4 @@
  * 1. Simula el arranque de una aplicacion declarando variables de estado (memoriaLibre, conexionBD, version).
  * 2. Usa console.info, console.warn y console.error segun corresponda a cada dato.
  */
+
